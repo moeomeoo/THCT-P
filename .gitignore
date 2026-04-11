@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+.vscode/
+
+yolo_data/
+labels/
+
+runs/
+
+yolov8n.pt
+
+.secret_key
+.venv/
+.env
